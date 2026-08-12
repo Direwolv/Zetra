@@ -1,0 +1,49 @@
+/* ============================================
+   Section-level layout rhythm
+   ============================================ */
+
+.section {
+  padding-block: var(--space-2xl);
+}
+
+.section--tight {
+  padding-block: var(--space-xl);
+}
+
+.section--dark {
+  background: var(--color-navy);
+  color: var(--color-text-on-dark-dim);
+}
+
+.section--surface {
+  background: var(--color-surface);
+}
+
+.section-head {
+  max-width: 640px;
+  margin-bottom: var(--space-lg);
+}
+
+.section-head + .grid { margin-top: var(--space-md); }
+
+.section-head--split {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: none;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+@media (min-width: 768px) {
+  .section-head--split { flex-direction: row; align-items: flex-end; }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity var(--dur-med) var(--ease), transform var(--dur-med) var(--ease);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

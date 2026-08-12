@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Models — Zetra</title>
+<meta name="description" content="Browse the full Zetra lineup: sedans, SUVs, crossovers and performance coupes.">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="navbar" data-menu-open="false">
+  <div class="container navbar__inner">
+    <a href="../index.html" class="wordmark wordmark--on-dark" aria-label="Zetra home">Zet<span>ra</span></a>
+    <nav class="navbar__links" aria-label="Primary">
+      <a class="navbar__link" href="models.html">Models</a>
+      <a class="navbar__link" href="electric.html">Electric</a>
+      <a class="navbar__link" href="configurator.html">Configure</a>
+      <a class="navbar__link" href="contact.html">Find a Dealer</a>
+    </nav>
+    <div class="navbar__actions">
+      <button class="navbar__icon-btn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <button class="navbar__icon-btn" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></button>
+      <button class="navbar__icon-btn" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+      <button class="navbar__toggle" aria-label="Menu" aria-expanded="false"><span class="navbar__toggle-bar"></span></button>
+    </div>
+  </div>
+  <nav class="navbar__drawer" aria-label="Mobile">
+    <a class="navbar__drawer-link" href="models.html">Models</a>
+    <a class="navbar__drawer-link" href="electric.html">Electric</a>
+    <a class="navbar__drawer-link" href="configurator.html">Configure</a>
+    <a class="navbar__drawer-link" href="contact.html">Find a Dealer</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="page-header">
+    <div class="container">
+      <span class="eyebrow" style="color:#6fa4ec;">Full Lineup</span>
+      <h1 style="color:#fff;">Every Zetra, side by side.</h1>
+      <p>Four models built on the same standard of quiet, confident engineering.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--cards" data-model-grid>
+        <!-- Populated at runtime from data/models.json by js/main.js -->
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight section--surface">
+    <div class="container">
+      <div class="cta-strip reveal" style="background: var(--color-navy);">
+        <div>
+          <h3 style="color:#fff;">Not sure which model fits?</h3>
+          <p>Answer a few questions and we'll point you to the right trim.</p>
+        </div>
+        <a href="configurator.html" class="btn btn--outline">Start the Configurator</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container grid grid--footer">
+    <div class="footer__brand">
+      <a href="../index.html" class="wordmark wordmark--on-dark" aria-label="Zetra home">Zet<span>ra</span></a>
+      <p>Designed and engineered with one goal: make every mile feel deliberate.</p>
+    </div>
+    <div class="footer__col"><h4>Contact</h4><ul><li><a href="contact.html">Find a Dealer</a></li><li><a href="tel:+18005550149">1-800-555-0149</a></li></ul></div>
+    <div class="footer__col"><h4>Services</h4><ul><li><a href="configurator.html">Build & Price</a></li><li><a href="#">Financing</a></li></ul></div>
+    <div class="footer__col"><h4>Models</h4><ul><li><a href="models.html">Aria — Sedan</a></li><li><a href="models.html">Kai — Crossover</a></li></ul></div>
+    <div class="footer__col"><h4>Electric</h4><ul><li><a href="electric.html">Zetra Volt</a></li><li><a href="electric.html">Charging Network</a></li></ul></div>
+  </div>
+  <div class="container footer__bottom">
+    <span>&copy; <span data-year>2026</span> Zetra Motor Company. All rights reserved.</span>
+    <div class="footer__legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Accessibility</a></div>
+  </div>
+</footer>
+
+<script type="module" src="../js/main.js"></script>
+</body>
+</html>

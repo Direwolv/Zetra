@@ -1,0 +1,93 @@
+/* ============================================
+   Typography
+   ============================================ */
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--color-navy);
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: var(--fs-h1);
+  line-height: 1.05;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: var(--fs-h2);
+  line-height: 1.12;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: var(--fs-h3);
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+p { max-width: 62ch; }
+
+.eyebrow {
+  font-family: var(--font-heading);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.text-small {
+  font-size: var(--fs-small);
+  color: var(--color-text);
+}
+
+/* ---- Wordmark / typographic logo ----
+   Zetra has no pictorial mark: the brand lives entirely in the
+   custom letterspacing + weight-contrast of its wordmark. The
+   crossbar of the "Z" doubles as an underline accent on :hover. */
+.wordmark {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  color: var(--color-navy);
+}
+
+.wordmark span {
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.wordmark::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 22px;
+  height: 3px;
+  background: var(--color-accent);
+  transition: width var(--dur-med) var(--ease);
+}
+
+.wordmark:hover::after {
+  width: 100%;
+}
+
+.wordmark--on-dark {
+  color: var(--color-text-on-dark);
+}
+
+.wordmark--large {
+  font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem);
+}

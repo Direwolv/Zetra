@@ -1,0 +1,78 @@
+/* ============================================
+   Carousel controls (used by hero-slider.js)
+   and the app / newsletter CTA strip
+   ============================================ */
+
+.hero__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #fff;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--dur-fast) var(--ease);
+}
+.hero__arrow:hover { background: rgba(255,255,255,0.22); }
+@media (min-width: 768px) {
+  .hero__arrow { display: flex; }
+}
+.hero__arrow--prev { left: var(--gutter); }
+.hero__arrow--next { right: var(--gutter); }
+.hero__arrow svg { width: 18px; height: 18px; }
+
+/* Newsletter / app CTA strip */
+.cta-strip {
+  background: var(--color-accent);
+  background: linear-gradient(120deg, var(--color-accent) 0%, var(--color-accent-dim) 100%);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+@media (min-width: 768px) {
+  .cta-strip {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-lg) var(--space-xl);
+  }
+}
+.cta-strip h3 { color: #fff; font-size: 1.5rem; }
+.cta-strip p { color: rgba(255,255,255,0.85); font-size: 0.9375rem; }
+
+.cta-strip__form {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.cta-strip__form input[type="email"] {
+  flex: 1;
+  min-width: 220px;
+  padding: 0.85rem 1.1rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+.cta-strip__form input[type="email"]::placeholder { color: rgba(255,255,255,0.7); }
+.cta-strip__form input[type="email"]:focus {
+  outline: none;
+  border-color: #fff;
+  background: rgba(255,255,255,0.18);
+}
+
+.form-msg {
+  font-size: var(--fs-small);
+  margin-top: 0.5rem;
+}
+.form-msg[data-state="error"] { color: #ffd7d7; }
+.form-msg[data-state="success"] { color: #d7ffe0; }

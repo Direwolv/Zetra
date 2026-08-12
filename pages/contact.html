@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find a Dealer & Contact — Zetra</title>
+<meta name="description" content="Find your nearest Zetra dealer, schedule a test drive, or get in touch with our team.">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="navbar" data-menu-open="false">
+  <div class="container navbar__inner">
+    <a href="../index.html" class="wordmark wordmark--on-dark" aria-label="Zetra home">Zet<span>ra</span></a>
+    <nav class="navbar__links" aria-label="Primary">
+      <a class="navbar__link" href="models.html">Models</a>
+      <a class="navbar__link" href="electric.html">Electric</a>
+      <a class="navbar__link" href="configurator.html">Configure</a>
+      <a class="navbar__link" href="contact.html">Find a Dealer</a>
+    </nav>
+    <div class="navbar__actions">
+      <button class="navbar__icon-btn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <button class="navbar__icon-btn" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></button>
+      <button class="navbar__icon-btn" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+      <button class="navbar__toggle" aria-label="Menu" aria-expanded="false"><span class="navbar__toggle-bar"></span></button>
+    </div>
+  </div>
+  <nav class="navbar__drawer" aria-label="Mobile">
+    <a class="navbar__drawer-link" href="models.html">Models</a>
+    <a class="navbar__drawer-link" href="electric.html">Electric</a>
+    <a class="navbar__drawer-link" href="configurator.html">Configure</a>
+    <a class="navbar__drawer-link" href="contact.html">Find a Dealer</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="page-header">
+    <div class="container">
+      <span class="eyebrow" style="color:#6fa4ec;">Find a Dealer</span>
+      <h1 style="color:#fff;">Let's get you behind the wheel.</h1>
+      <p>Book a test drive, ask a question, or find your nearest showroom.</p>
+    </div>
+  </div>
+
+  <section class="section section--surface">
+    <div class="container grid grid--split">
+      <div>
+        <span class="eyebrow">Contact Us</span>
+        <h2>Send us a message</h2>
+        <p style="margin: var(--space-sm) 0 var(--space-md);">Our team typically replies within one business day.</p>
+
+        <form data-validate novalidate style="display:flex; flex-direction:column; gap: var(--space-sm); max-width: 480px;">
+          <div>
+            <label class="text-small" for="name">Full name</label><br>
+            <input id="name" name="name" type="text" required
+              style="width:100%; margin-top:4px; padding:0.85rem 1rem; border-radius: var(--radius-sm); border:1.5px solid var(--color-bg); background: var(--color-bg);">
+          </div>
+          <div>
+            <label class="text-small" for="email">Email address</label><br>
+            <input id="email" name="email" type="email" required
+              style="width:100%; margin-top:4px; padding:0.85rem 1rem; border-radius: var(--radius-sm); border:1.5px solid var(--color-bg); background: var(--color-bg);">
+          </div>
+          <div>
+            <label class="text-small" for="zip">ZIP code</label><br>
+            <input id="zip" name="zip" type="text" inputmode="numeric" required
+              style="width:100%; margin-top:4px; padding:0.85rem 1rem; border-radius: var(--radius-sm); border:1.5px solid var(--color-bg); background: var(--color-bg);">
+          </div>
+          <div>
+            <label class="text-small" for="message">Message</label><br>
+            <textarea id="message" name="message" rows="4" required
+              style="width:100%; margin-top:4px; padding:0.85rem 1rem; border-radius: var(--radius-sm); border:1.5px solid var(--color-bg); background: var(--color-bg); resize:vertical;"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Message</button>
+        </form>
+      </div>
+
+      <div>
+        <span class="eyebrow">Nearby Showrooms</span>
+        <h2>Zetra Chattogram</h2>
+        <div style="margin-top: var(--space-md); display:flex; flex-direction:column; gap: var(--space-md);">
+          <div class="finder-tile">
+            <span class="finder-tile__title">Zetra Chattogram Showroom</span>
+            <span class="finder-tile__desc">CDA Avenue, Chattogram — Open daily 10am–8pm</span>
+            <a href="tel:+18005550149" class="btn btn--ghost btn--sm">Call Showroom</a>
+          </div>
+          <div class="finder-tile">
+            <span class="finder-tile__title">Zetra Service Center</span>
+            <span class="finder-tile__desc">Agrabad Commercial Area — Mon–Sat 9am–6pm</span>
+            <a href="tel:+18005550149" class="btn btn--ghost btn--sm">Call Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container grid grid--footer">
+    <div class="footer__brand">
+      <a href="../index.html" class="wordmark wordmark--on-dark" aria-label="Zetra home">Zet<span>ra</span></a>
+      <p>Designed and engineered with one goal: make every mile feel deliberate.</p>
+    </div>
+    <div class="footer__col"><h4>Contact</h4><ul><li><a href="contact.html">Find a Dealer</a></li><li><a href="tel:+18005550149">1-800-555-0149</a></li></ul></div>
+    <div class="footer__col"><h4>Services</h4><ul><li><a href="configurator.html">Build & Price</a></li><li><a href="#">Financing</a></li></ul></div>
+    <div class="footer__col"><h4>Models</h4><ul><li><a href="models.html">Aria — Sedan</a></li><li><a href="models.html">Kai — Crossover</a></li></ul></div>
+    <div class="footer__col"><h4>Electric</h4><ul><li><a href="electric.html">Zetra Volt</a></li><li><a href="electric.html">Charging Network</a></li></ul></div>
+  </div>
+  <div class="container footer__bottom">
+    <span>&copy; <span data-year>2026</span> Zetra Motor Company. All rights reserved.</span>
+    <div class="footer__legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Accessibility</a></div>
+  </div>
+</footer>
+
+<script type="module" src="../js/main.js"></script>
+</body>
+</html>

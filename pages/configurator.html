@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure & Price — Zetra</title>
+<meta name="description" content="Build and price your Zetra Kai: choose trim, wheels, and paint color, and see your estimate update live.">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="navbar" data-menu-open="false">
+  <div class="container navbar__inner">
+    <a href="../index.html" class="wordmark wordmark--on-dark" aria-label="Zetra home">Zet<span>ra</span></a>
+    <nav class="navbar__links" aria-label="Primary">
+      <a class="navbar__link" href="models.html">Models</a>
+      <a class="navbar__link" href="electric.html">Electric</a>
+      <a class="navbar__link" href="configurator.html">Configure</a>
+      <a class="navbar__link" href="contact.html">Find a Dealer</a>
+    </nav>
+    <div class="navbar__actions">
+      <button class="navbar__icon-btn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <button class="navbar__icon-btn" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></button>
+      <button class="navbar__icon-btn" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+      <button class="navbar__toggle" aria-label="Menu" aria-expanded="false"><span class="navbar__toggle-bar"></span></button>
+    </div>
+  </div>
+  <nav class="navbar__drawer" aria-label="Mobile">
+    <a class="navbar__drawer-link" href="models.html">Models</a>
+    <a class="navbar__drawer-link" href="electric.html">Electric</a>
+    <a class="navbar__drawer-link" href="configurator.html">Configure</a>
+    <a class="navbar__drawer-link" href="contact.html">Find a Dealer</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="page-header">
+    <div class="container">
+      <span class="eyebrow" style="color:#6fa4ec;">Build & Price</span>
+      <h1 style="color:#fff;">Configure your Zetra Kai.</h1>
+      <p>Pricing updates instantly as you choose. Estimate excludes tax, title, and destination.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container configurator" data-configurator>
+
+      <div class="configurator__preview">
+        <img data-preview src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1000&q=80" alt="Zetra Kai preview in the selected color" width="1000" height="750">
+      </div>
+
+      <div>
+        <div class="config-group">
+          <h4>Trim</h4>
+          <label class="config-option">
+            <span>Base</span>
+            <input type="radio" name="trim" value="base" checked>
+            <span class="config-option__price">Included</span>
+          </label>
+          <label class="config-option">
+            <span>Sport</span>
+            <input type="radio" name="trim" value="sport">
+            <span class="config-option__price">+$3,400</span>
+          </label>
+          <label class="config-option">
+            <span>Premium</span>
+            <input type="radio" name="trim" value="premium">
+            <span class="config-option__price">+$6,900</span>
+          </label>
+        </div>
+
+        <div class="config-group">
+          <h4>Wheels</h4>
+          <label class="config-option">
+            <span>17&quot; Standard</span>
+            <input type="radio" name="wheels" value="standard" checked>
+            <span class="config-option__price">Included</span>
+          </label>
+          <label class="config-option">
+            <span>18&quot; Sport</span>
+            <input type="radio" name="wheels" value="sport18">
+            <span class="config-option__price">+$900</span>
+          </label>
+          <label class="config-option">
+            <span>19&quot; Forged</span>
+            <input type="radio" name="wheels" value="forged19">
+            <span class="config-option__price">+$1,800</span>
+          </label>
+        </div>
+
+        <div class="config-group">
+          <h4>Exterior Color — <span data-color-label>Deep Navy</span></h4>
+          <div class="color-swatches">
+            <button type="button" class="color-swatch color-swatch--navy is-selected" data-color="navy" aria-label="Deep Navy"></button>
+            <button type="button" class="color-swatch color-swatch--fog" data-color="fog" aria-label="Fog White"></button>
+            <button type="button" class="color-swatch color-swatch--gold" data-color="gold" aria-label="Muted Gold, adds $650"></button>
+          </div>
+        </div>
+
+        <div class="configurator__summary">
+          <span class="text-small">Estimated price</span>
+          <strong data-total-price>$36,800</strong>
+        </div>
+
+        <a href="contact.html" class="btn btn--primary btn--block" style="margin-top: var(--space-md);">Reserve This Build</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container grid grid--footer">
+    <div class="footer__brand">
+      <a href="../index.html" class="wordmark wordmark--on-dark" aria-label="Zetra home">Zet<span>ra</span></a>
+      <p>Designed and engineered with one goal: make every mile feel deliberate.</p>
+    </div>
+    <div class="footer__col"><h4>Contact</h4><ul><li><a href="contact.html">Find a Dealer</a></li><li><a href="tel:+18005550149">1-800-555-0149</a></li></ul></div>
+    <div class="footer__col"><h4>Services</h4><ul><li><a href="configurator.html">Build & Price</a></li><li><a href="#">Financing</a></li></ul></div>
+    <div class="footer__col"><h4>Models</h4><ul><li><a href="models.html">Aria — Sedan</a></li><li><a href="models.html">Kai — Crossover</a></li></ul></div>
+    <div class="footer__col"><h4>Electric</h4><ul><li><a href="electric.html">Zetra Volt</a></li><li><a href="electric.html">Charging Network</a></li></ul></div>
+  </div>
+  <div class="container footer__bottom">
+    <span>&copy; <span data-year>2026</span> Zetra Motor Company. All rights reserved.</span>
+    <div class="footer__legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Accessibility</a></div>
+  </div>
+</footer>
+
+<script type="module" src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "aria",
+    "name": "Zetra Aria",
+    "category": "Sedan",
+    "tagline": "Executive sedan tuned for silence, sculpted for speed.",
+    "price": 42500,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "volt",
+    "name": "Zetra Volt",
+    "category": "Electric SUV",
+    "tagline": "300 miles of range wrapped in a family-ready frame.",
+    "price": 51900,
+    "badge": "Electric",
+    "image": "https://images.unsplash.com/photo-1571127236794-81c0bbfe1ce3?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "kai",
+    "name": "Zetra Kai",
+    "category": "Crossover",
+    "tagline": "City-agile, weekend-ready, engineered in between.",
+    "price": 36800,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "raze",
+    "name": "Zetra Raze",
+    "category": "Performance Coupe",
+    "tagline": "0–60 in 3.4s. Track-bred, road-legal.",
+    "price": 68200,
+    "badge": "Limited",
+    "image": "https://images.unsplash.com/photo-1614026480418-bc3f9c3b1e1b?auto=format&fit=crop&w=900&q=80"
+  }
+]
