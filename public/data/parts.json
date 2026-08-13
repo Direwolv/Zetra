@@ -1,0 +1,65 @@
+[
+  {
+    "id": "engine",
+    "name": "Engine — Longblock",
+    "category": "Engines",
+    "price": 2499.00,
+    "badge": "Bestseller",
+    "desc": "Complete longblock engine, remanufactured to factory spec with a 3-year warranty.",
+    "image": "https://images.pexels.com/photos/5158155/pexels-photo-5158155.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": "windshield",
+    "name": "Windshield — Laminated",
+    "category": "Glass",
+    "price": 399.00,
+    "badge": null,
+    "desc": "OEM-fit laminated windshield with built-in antenna channels and acoustic film.",
+    "image": "https://images.pexels.com/photos/10961473/pexels-photo-10961473.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": "headlight",
+    "name": "Headlight Assembly — LED",
+    "category": "Lighting",
+    "price": 199.00,
+    "badge": null,
+    "desc": "Full LED headlight assembly (left or right) with mounting hardware and auto-leveling.",
+    "image": "https://images.pexels.com/photos/16352272/pexels-photo-16352272.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": "stickers",
+    "name": "Custom Sticker Pack",
+    "category": "Styling",
+    "price": 24.99,
+    "badge": null,
+    "desc": "Premium vinyl decals, weatherproof and UV-stable — set of 6 custom designs.",
+    "image": "https://images.pexels.com/photos/10162529/pexels-photo-10162529.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": "sunroof",
+    "name": "Panoramic Sun Roof",
+    "category": "Roof",
+    "price": 1499.00,
+    "badge": "New",
+    "desc": "Power panoramic glass roof with tilt & slide opening and one-touch sunshade.",
+    "image": "https://images.pexels.com/photos/29036737/pexels-photo-29036737.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": "tyres",
+    "name": "Performance Tyres — Set of 4",
+    "category": "Wheels",
+    "price": 620.00,
+    "badge": null,
+    "desc": "Ultra-high-performance summer tyres, 235/45 R18, with reinforced sidewalls.",
+    "image": "https://images.pexels.com/photos/34357281/pexels-photo-34357281.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": "rims",
+    "name": "Alloy Rims — Set of 4",
+    "category": "Wheels",
+    "price": 1100.00,
+    "badge": null,
+    "desc": "Forged 19\" alloy rims in silver finish, hub-centric and TÜV-certified.",
+    "image": "https://images.pexels.com/photos/20408753/pexels-photo-20408753.jpeg?auto=compress&cs=tinysrgb&w=800"
+  }
+]

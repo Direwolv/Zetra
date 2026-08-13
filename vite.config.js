@@ -14,7 +14,8 @@ export default defineConfig({
         models: resolve(__dirname, 'pages/models.html'),
         electric: resolve(__dirname, 'pages/electric.html'),
         configurator: resolve(__dirname, 'pages/configurator.html'),
-        contact: resolve(__dirname, 'pages/contact.html')
+        contact: resolve(__dirname, 'pages/contact.html'),
+        'spare-parts': resolve(__dirname, 'pages/spare-parts.html')
       }
     }
   }
