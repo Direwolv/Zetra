@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spare Parts — Zetra</title>
+<meta name="description" content="Genuine Zetra spare parts and accessories: engines, headlights, windshields and more.">
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem('zetra-theme');
+      var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="navbar" data-menu-open="false">
+  <div class="container navbar__inner">
+    <a href="../index.html" class="wordmark wordmark--on-dark" aria-label="Zetra home">Zet<span>ra</span></a>
+    <nav class="navbar__links" aria-label="Primary">
+      <a class="navbar__link" href="models.html">Models</a>
+      <a class="navbar__link" href="electric.html">Electric</a>
+      <a class="navbar__link" href="spare-parts.html">Spare Parts</a>
+      <a class="navbar__link" href="configurator.html">Configure</a>
+      <a class="navbar__link" href="contact.html">Find a Dealer</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="navbar__icon-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/></svg>
+      </button>
+      <div style="position:relative; display:inline-block; margin-left:8px">
+        <a href="#cart" class="btn btn--outline" aria-label="Cart">Cart <span id="spare-cart-count" style="margin-left:8px">0</span></a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" data-theme-toggle></button>
+      <button class="navbar__toggle" aria-label="Menu" aria-expanded="false"><span class="navbar__toggle-bar"></span></button>
+    </div>
+  </div>
+
+  <nav class="navbar__drawer" aria-label="Mobile">
+    <a class="navbar__drawer-link" href="models.html">Models</a>
+    <a class="navbar__drawer-link" href="electric.html">Electric</a>
+    <a class="navbar__drawer-link" href="spare-parts.html">Spare Parts</a>
+    <a class="navbar__drawer-link" href="configurator.html">Configure</a>
+    <a class="navbar__drawer-link" href="contact.html">Find a Dealer</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="page-header">
+    <div class="container">
+      <span class="eyebrow">Spare Parts</span>
+      <h1>Genuine parts & accessories</h1>
+      <p>Find engines, windshields, headlights and more — genuine Zetra parts backed by warranty.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid" data-spare-grid>
+        <!-- Product cards injected by js/spareparts.js -->
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container grid grid--footer">
+    <div class="footer__brand">
+      <a href="../index.html" class="wordmark wordmark--on-dark" aria-label="Zetra home">Zet<span>ra</span></a>
+      <p>Designed and engineered with one goal: make every mile feel deliberate.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram"></a>
+        <a href="#" aria-label="YouTube"></a>
+        <a href="#" aria-label="X"></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="contact.html">Find a Dealer</a></li>
+        <li><a href="tel:+18005550149">1-800-555-0149</a></li>
+        <li><a href="mailto:hello@zetra.example">hello@zetra.example</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="configurator.html">Build & Price</a></li>
+        <li><a href="#">Financing</a></li>
+        <li><a href="#">Trade-In Estimate</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Models</h4>
+      <ul>
+        <li><a href="models.html">Aria — Sedan</a></li>
+        <li><a href="models.html">Kai — Crossover</a></li>
+        <li><a href="models.html">Raze — Coupe</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Electric</h4>
+      <ul>
+        <li><a href="electric.html">Zetra Volt</a></li>
+        <li><a href="electric.html">Charging Network</a></li>
+        <li><a href="electric.html">Battery Warranty</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <span>&copy; <span data-year>2026</span> Zetra Motor Company. All rights reserved.</span>
+    <div class="footer__legal">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="../js/spareparts.js"></script>
+</body>
+</html>

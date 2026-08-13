@@ -19,6 +19,7 @@
 @import 'components/_cards.css';
 @import 'components/_footer.css';
 @import 'components/_carousel.css';
+@import 'components/_spareparts.css';
 
 /* Utility helpers used across pages */
 .visually-hidden {
