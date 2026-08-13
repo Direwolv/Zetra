@@ -15,6 +15,11 @@
   --color-text-on-dark: #E8ECF3;
   --color-text-on-dark-dim: #A9B4C7;
 
+  /* Theme-aware tokens (overridden in base/_theme.css) */
+  --color-heading: #0B1F3A;
+  --color-line: #E1E5EB;
+  --color-line-strong: rgba(11, 31, 58, 0.3);
+
   /* Typography */
   --font-heading: 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;

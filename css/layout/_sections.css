@@ -6,6 +6,11 @@
   padding-block: var(--space-2xl);
 }
 
+@media (max-width: 767px) {
+  .section { padding-block: var(--space-xl); }
+  .section--tight { padding-block: var(--space-lg); }
+}
+
 .section--tight {
   padding-block: var(--space-xl);
 }

@@ -76,3 +76,21 @@
 }
 .form-msg[data-state="error"] { color: #ffd7d7; }
 .form-msg[data-state="success"] { color: #d7ffe0; }
+
+/* Generic form fields (contact form etc.) */
+.field {
+  width: 100%;
+  margin-top: 4px;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-line);
+  background: var(--color-surface);
+  color: var(--color-heading);
+}
+.field::placeholder { color: var(--color-text); }
+.field:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(28, 105, 212, 0.15);
+}
+textarea.field { resize: vertical; min-height: 96px; }

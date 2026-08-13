@@ -32,7 +32,7 @@
 .finder-tile__title {
   font-family: var(--font-heading);
   font-weight: 600;
-  color: var(--color-navy);
+  color: var(--color-heading);
   font-size: 1rem;
 }
 .finder-tile__desc {
@@ -120,7 +120,7 @@
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 1.125rem;
-  color: var(--color-navy);
+  color: var(--color-heading);
 }
 .model-card__tagline {
   font-size: var(--fs-small);
@@ -133,12 +133,12 @@
   justify-content: space-between;
   margin-top: var(--space-sm);
   padding-top: var(--space-sm);
-  border-top: 1px solid var(--color-bg);
+  border-top: 1px solid var(--color-line);
 }
 .model-card__price {
   font-family: var(--font-heading);
   font-weight: 600;
-  color: var(--color-navy);
+  color: var(--color-heading);
   font-size: 0.9375rem;
 }
 .model-card__price span {
@@ -178,7 +178,7 @@
 .config-group h4 {
   font-family: var(--font-heading);
   font-size: 0.9375rem;
-  color: var(--color-navy);
+  color: var(--color-heading);
   margin-bottom: var(--space-sm);
 }
 
@@ -187,7 +187,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 0.9rem 1rem;
-  border: 1.5px solid var(--color-bg);
+  border: 1.5px solid var(--color-line);
   border-radius: var(--radius-sm);
   margin-bottom: 0.6rem;
   cursor: pointer;
@@ -209,7 +209,7 @@
   height: 34px;
   border-radius: 50%;
   border: 2px solid transparent;
-  outline: 1px solid var(--color-bg);
+  outline: 1px solid var(--color-line);
   outline-offset: 2px;
   transition: transform var(--dur-fast) var(--ease), outline-color var(--dur-fast) var(--ease);
 }
@@ -223,7 +223,7 @@
 .color-swatch--gold { background: #C9A15A; }
 
 .configurator__summary {
-  border-top: 1px solid var(--color-bg);
+  border-top: 1px solid var(--color-line);
   margin-top: var(--space-md);
   padding-top: var(--space-md);
   display: flex;
@@ -233,5 +233,5 @@
 .configurator__summary strong {
   font-family: var(--font-heading);
   font-size: 1.375rem;
-  color: var(--color-navy);
+  color: var(--color-heading);
 }

@@ -4,6 +4,7 @@ import { initHeroSlider } from './modules/hero-slider.js';
 import { initScrollAnimations } from './modules/scrollAnimations.js';
 import { initFormValidation } from './modules/formValidation.js';
 import { initConfigurator } from './modules/configurator.js';
+import { initThemeToggle } from './modules/theme.js';
 import { qs, formatPrice } from './utils/helpers.js';
 
 async function renderModelGrid() {
@@ -11,7 +12,7 @@ async function renderModelGrid() {
   if (!grid) return;
 
   try {
-    const res = await fetch('/data/models.json');
+    const res = await fetch(`${import.meta.env.BASE_URL}data/models.json`);
     const models = await res.json();
 
     grid.innerHTML = models
@@ -44,6 +45,7 @@ async function renderModelGrid() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  initThemeToggle();
   initNavbar();
   initHeroSlider();
   initScrollAnimations();

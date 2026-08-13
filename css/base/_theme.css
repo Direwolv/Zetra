@@ -1,0 +1,68 @@
+/* ============================================
+   ZETRA — Theme system
+   Dark-mode token overrides + theme toggle
+   ============================================ */
+
+html {
+  color-scheme: light;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-navy: #0B1F3A;
+  --color-midnight: #13294B;
+  --color-accent: #3B82F6;
+  --color-accent-dim: #1C69D4;
+
+  --color-text: #B9C4D6;
+  --color-bg: #0B1220;
+  --color-surface: #141D30;
+
+  --color-text-on-dark: #E8ECF3;
+  --color-text-on-dark-dim: #A9B4C7;
+
+  --color-heading: #E8ECF3;
+  --color-line: rgba(232, 236, 243, 0.14);
+  --color-line-strong: rgba(232, 236, 243, 0.4);
+}
+
+/* Smooth theme switching without jarring jumps */
+body,
+.section--surface,
+.section--dark,
+.finder-tile,
+.model-card,
+.promo,
+.config-option,
+.navbar,
+.footer,
+.page-header,
+.cta-strip {
+  transition:
+    background-color var(--dur-med) var(--ease),
+    color var(--dur-med) var(--ease),
+    border-color var(--dur-med) var(--ease);
+}
+
+/* ---- Theme toggle button (lives in the navbar) ---- */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: var(--color-text-on-dark-dim);
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+}
+.theme-toggle__icon--sun { display: none; }
+html[data-theme="dark"] .theme-toggle__icon--sun { display: block; }
+html[data-theme="dark"] .theme-toggle__icon--moon { display: none; }

@@ -54,6 +54,12 @@
   align-items: center;
   gap: var(--space-sm);
 }
+@media (max-width: 767px) {
+  .navbar__actions { gap: 2px; }
+  /* Keep the mobile header clean: hide the decorative search/account/
+     wishlist icons and show only the theme toggle + hamburger. */
+  .navbar__icon-btn { display: none; }
+}
 
 .navbar__icon-btn {
   display: inline-flex;
@@ -109,7 +115,10 @@
   transform: translateX(100%);
   transition: transform var(--dur-med) var(--ease);
   overflow-y: auto;
-  padding: var(--space-lg) var(--gutter);
+  padding:
+    var(--space-lg)
+    var(--gutter)
+    calc(var(--space-lg) + env(safe-area-inset-bottom, 0px));
   z-index: 99;
 }
 .navbar[data-menu-open="true"] .navbar__drawer {

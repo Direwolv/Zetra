@@ -38,12 +38,12 @@
 
 .btn--outline-navy {
   background: transparent;
-  color: var(--color-navy);
-  border: 1.5px solid rgba(11,31,58,0.3);
+  color: var(--color-heading);
+  border: 1.5px solid var(--color-line-strong);
 }
 .btn--outline-navy:hover {
-  border-color: var(--color-navy);
-  background: rgba(11,31,58,0.04);
+  border-color: var(--color-heading);
+  background: rgba(28, 105, 212, 0.08);
 }
 
 .btn--ghost {
@@ -65,4 +65,8 @@
 
 .btn--block {
   width: 100%;
+}
+
+@media (max-width: 480px) {
+  .btn { padding: 0.8rem 1.4rem; }
 }
